@@ -16,6 +16,7 @@
 - [Concepto y requisitos iniciales](docs/CONCEPTO-Y-REQUISITOS.md).
 - [Investigación de apps existentes, quejas y oportunidades](docs/INVESTIGACION-APPS-Y-QUEJAS-20261226.md).
 - [Base técnica y viabilidad, PW-001/002 (LiveKit, Opus, LAN y datos móviles)](docs/BASE-TECNICA-Y-VIABILIDAD-PW001-002.md).
+- [PW-003: proyectos abiertos verificados y alternativa de relay WSS](docs/PW003-REPOSITORIOS-Y-RELAY-WSS.md).
 
 ## Estado
 
