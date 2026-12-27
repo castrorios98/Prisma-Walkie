@@ -18,8 +18,8 @@
 - [Base técnica y viabilidad, PW-001/002 (LiveKit, Opus, LAN y datos móviles)](docs/BASE-TECNICA-Y-VIABILIDAD-PW001-002.md).
 - [PW-003: proyectos abiertos verificados y alternativa de relay WSS](docs/PW003-REPOSITORIOS-Y-RELAY-WSS.md).
 
-- [PW-004: encargo de primer prototipo local](docs/PW004-ENCARGO-PROTOTIPO.md).
+- [PW-004: encargo y resultado del prototipo local](docs/PW004-ENCARGO-PROTOTIPO.md).
 
 ## Estado
 
-26 de diciembre de 2026: concepto y base técnica documentados; no existe implementación, APK, servidor contratado ni pruebas de conexión real. Encargo PW-004 preparado para iniciar implementación local y validar alternativas de voz y alojamiento gratuito. No afirmar que la aplicación funciona en redes distintas hasta probarlo físicamente.
+26 de diciembre de 2026, 21:17 CR: PW-004 entregado localmente según Codex (cfc1c76); APK 0.0.4 con interfaz, canales, control de turno y audio sintético. Coordinador y relay WSS/Opus probados en PC; transporte Android, voz real, pruebas físicas e Internet pendientes. GO laboratorio local, NO-GO voz real e Internet. Sin servidor contratado, publicación ni instalación.
