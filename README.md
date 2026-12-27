@@ -15,7 +15,8 @@
 
 - [Concepto y requisitos iniciales](docs/CONCEPTO-Y-REQUISITOS.md).
 - [Investigación de apps existentes, quejas y oportunidades](docs/INVESTIGACION-APPS-Y-QUEJAS-20261226.md).
+- [Base técnica y viabilidad, PW-001/002 (LiveKit, Opus, LAN y datos móviles)](docs/BASE-TECNICA-Y-VIABILIDAD-PW001-002.md).
 
 ## Estado
 
-26 de diciembre de 2026: concepto documentado; no existe implementación, APK, servidor contratado ni pruebas de conexión real. Investigar y validar opciones de voz en tiempo real y alojamiento gratuito antes de desarrollar. No afirmar que la aplicación funciona en redes distintas hasta probarlo físicamente.
+26 de diciembre de 2026: concepto y base técnica documentados; no existe implementación, APK, servidor contratado ni pruebas de conexión real. Investigar y validar opciones de voz en tiempo real y alojamiento gratuito antes de desarrollar. No afirmar que la aplicación funciona en redes distintas hasta probarlo físicamente.
