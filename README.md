@@ -18,6 +18,8 @@
 - [Base técnica y viabilidad, PW-001/002 (LiveKit, Opus, LAN y datos móviles)](docs/BASE-TECNICA-Y-VIABILIDAD-PW001-002.md).
 - [PW-003: proyectos abiertos verificados y alternativa de relay WSS](docs/PW003-REPOSITORIOS-Y-RELAY-WSS.md).
 
+- [PW-004: encargo de primer prototipo local](docs/PW004-ENCARGO-PROTOTIPO.md).
+
 ## Estado
 
-26 de diciembre de 2026: concepto y base técnica documentados; no existe implementación, APK, servidor contratado ni pruebas de conexión real. Investigar y validar opciones de voz en tiempo real y alojamiento gratuito antes de desarrollar. No afirmar que la aplicación funciona en redes distintas hasta probarlo físicamente.
+26 de diciembre de 2026: concepto y base técnica documentados; no existe implementación, APK, servidor contratado ni pruebas de conexión real. Encargo PW-004 preparado para iniciar implementación local y validar alternativas de voz y alojamiento gratuito. No afirmar que la aplicación funciona en redes distintas hasta probarlo físicamente.
