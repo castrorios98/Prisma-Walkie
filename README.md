@@ -13,7 +13,8 @@
 
 **Prioridad:** herramientas gratuitas, privacidad y funcionamiento real. No contratar servicios ni depender de una cuota de pago para operar; la viabilidad de la comunicación remota todavía debe comprobarse.
 
-[Concepto y requisitos iniciales](docs/CONCEPTO-Y-REQUISITOS.md).
+- [Concepto y requisitos iniciales](docs/CONCEPTO-Y-REQUISITOS.md).
+- [Investigación de apps existentes, quejas y oportunidades](docs/INVESTIGACION-APPS-Y-QUEJAS-20261226.md).
 
 ## Estado
 
