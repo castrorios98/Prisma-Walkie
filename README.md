@@ -1,1 +1,20 @@
-# Prisma-Walkie
+# Prisma Walkie
+
+**Hable con su equipo en un toque.** Walkie-talkie digital para Android diseñado para que varias personas se comuniquen por Wi-Fi o datos móviles con una interfaz sencilla, inspirada en el estándar visual Prisma D.
+
+## Características previstas
+
+- Crear o unirse a un canal privado por invitación, con código o QR (propuesta inicial).
+- Botón principal grande: mantener presionado para hablar y soltar para silenciar.
+- Botón pequeño independiente de micrófono abierto/cerrado para mantener la transmisión cuando el usuario lo decide.
+- Identificar a quien habla, ver participantes conectados, estado de red y desconexiones. Mantener el micrófono silencioso por defecto.
+- Comunicación mediante Wi-Fi o datos móviles y reconexión segura. Un modo local sin Internet podría estudiarse por separado.
+- Estética Prisma D, ligera, intuitiva y accesible; teléfono y tablet Android como primera plataforma.
+
+**Prioridad:** herramientas gratuitas, privacidad y funcionamiento real. No contratar servicios ni depender de una cuota de pago para operar; la viabilidad de la comunicación remota todavía debe comprobarse.
+
+[Concepto y requisitos iniciales](docs/CONCEPTO-Y-REQUISITOS.md).
+
+## Estado
+
+26 de diciembre de 2026: concepto documentado; no existe implementación, APK, servidor contratado ni pruebas de conexión real. Investigar y validar opciones de voz en tiempo real y alojamiento gratuito antes de desarrollar. No afirmar que la aplicación funciona en redes distintas hasta probarlo físicamente.
